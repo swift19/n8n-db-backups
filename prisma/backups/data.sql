@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict L6WPdolIOEcU7cYxeEvPbKU89BuTMP9RNyLzYaqjrVC3qtsuhmvoRMc3x2T3Swo
+-- \restrict fRlqWU23bX6Xz6HJ9hfxdvEMTFwKvc99Mvm4yoaTccSqeQq8r8BoxTbqn0qyhry
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -1534,14 +1534,6 @@ COPY "storage"."buckets_analytics" ("name", "type", "format", "created_at", "upd
 
 
 --
--- Data for Name: buckets_vectors; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
---
-
-COPY "storage"."buckets_vectors" ("id", "type", "created_at", "updated_at") FROM stdin;
-\.
-
-
---
 -- Data for Name: lifecycle_abandoned_artifacts; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
 --
 
@@ -1570,14 +1562,6 @@ COPY "storage"."s3_multipart_uploads" ("id", "in_progress_size", "upload_signatu
 --
 
 COPY "storage"."s3_multipart_uploads_parts" ("id", "upload_id", "size", "part_number", "bucket_id", "key", "etag", "owner_id", "version", "created_at") FROM stdin;
-\.
-
-
---
--- Data for Name: vector_indexes; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
---
-
-COPY "storage"."vector_indexes" ("id", "name", "bucket_id", "data_type", "dimension", "distance_metric", "metadata_configuration", "created_at", "updated_at") FROM stdin;
 \.
 
 
@@ -1669,6 +1653,6 @@ SELECT pg_catalog.setval('"public"."workflow_publish_history_id_seq"', 1, false)
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict L6WPdolIOEcU7cYxeEvPbKU89BuTMP9RNyLzYaqjrVC3qtsuhmvoRMc3x2T3Swo
+-- \unrestrict fRlqWU23bX6Xz6HJ9hfxdvEMTFwKvc99Mvm4yoaTccSqeQq8r8BoxTbqn0qyhry
 
 RESET ALL;
